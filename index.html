@@ -48,10 +48,11 @@ button.d{color:var(--ex)}button.s{padding:4px 11px;font-size:13px;border-radius:
 .hero{text-align:center;margin-bottom:12px}.logo{width:78px;height:78px;margin:0 auto 8px;border-radius:28px;background:linear-gradient(135deg,#ffd1e3,#d9d4ff,#c9f3e3);display:flex;align-items:center;justify-content:center;font-size:40px;box-shadow:var(--sh)}
 .hero h2{margin:0;font-size:26px;background:linear-gradient(90deg,#e0679a,#7c6bd6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .av{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#3a2540;margin-right:10px;vertical-align:middle}
+#ft{max-width:760px;margin:0 auto;padding:4px 14px calc(28px + env(safe-area-inset-bottom,0px));text-align:center;font-size:12px;color:var(--mu)}
 </style>
 </head>
 <body>
-<div id="app"></div><div id="md"><div class="b" id="mb"></div></div><div id="ts"></div>
+<div id="app"></div><footer id="ft">©2026 Smart Asst. ผู้ช่วยหลังบ้าน สงวนลิขสิทธิ์</footer><div id="md"><div class="b" id="mb"></div></div><div id="ts"></div>
 <script>
 const idb=()=>new Promise((res,rej)=>{const r=indexedDB.open('smartmoney',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
 async function idbPut(k,v){try{(await idb()).transaction('kv','readwrite').objectStore('kv').put(v,k)}catch(e){}}
